@@ -1,0 +1,5 @@
+﻿Model,validation data accuracy,test set score accuracy,validation plus test set score data accuracy
+tree,0.966666667,0.83,1.796666667
+LR,0.88,0.83,1.71
+SVC,0.88,0.83,1.71
+knn,0.896666667,0.78,1.676666667

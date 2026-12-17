@@ -1,0 +1,8 @@
+﻿Model,best parms _train data,accuracy_val data,test set score,conf mtx_tp,conf mtx_fp
+LR,"{'C': 0.1, 'penalty': 'l2', 'solver': 'lbfgs'}",0.88,0.83,12,3
+,,,,,
+SVC,"{'C': 0.03162277660168379, 'gamma': 0.001, 'kernel': 'linear'}",0.88,0.83,12,3
+,,,,,
+tree,"{'criterion': 'gini', 'max_depth': 14, 'max_features': 'sqrt', 'min_samples_leaf': 1, 'min_samples_split': 5, 'splitter': 'random'}",0.966666667,0.83,12,3
+,,,,,
+knn,"{'algorithm': 'auto', 'n_neighbors': 1, 'p': 1}",0.896666667,0.78,11,3
